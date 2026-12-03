@@ -1,0 +1,29 @@
+Data: 4521 train 3616 test 905 positives 417 104
+Distinct combinations: 211 62
+    stage               model    CV_AP    CV_SD                                                                                       params
+ pre_call Logistic regression 0.301523 0.037699                                                 {"model__C": 1, "model__class_weight": null}
+ pre_call       Decision tree 0.293679 0.048073 {"model__class_weight": "balanced", "model__max_depth": null, "model__min_samples_leaf": 30}
+ pre_call       Random forest 0.298783 0.043102          {"model__class_weight": null, "model__max_depth": 5, "model__min_samples_leaf": 20}
+ pre_call      Prior baseline 0.115321 0.000000                                                                                           {}
+post_call Logistic regression 0.468549 0.057546                                                {"model__C": 10, "model__class_weight": null}
+post_call       Decision tree 0.432614 0.054810       {"model__class_weight": null, "model__max_depth": null, "model__min_samples_leaf": 30}
+post_call       Random forest 0.464849 0.045850           {"model__class_weight": null, "model__max_depth": 5, "model__min_samples_leaf": 5}
+post_call      Prior baseline 0.115321 0.000000                                                                                           {}
+    stage               model       AP  ROC_AUC  accuracy  precision   recall       F1       F2
+ pre_call Logistic regression 0.318016 0.688862  0.890608   0.600000 0.144231 0.232558 0.170068
+ pre_call       Decision tree 0.280631 0.650053  0.689503   0.189474 0.519231 0.277635 0.385164
+ pre_call       Random forest 0.296931 0.672729  0.890608   0.647059 0.105769 0.181818 0.127021
+ pre_call      Prior baseline 0.114917 0.500000  0.885083   0.000000 0.000000 0.000000 0.000000
+post_call Logistic regression 0.504005 0.879388  0.898343   0.657895 0.240385 0.352113 0.275330
+post_call       Decision tree 0.507081 0.869292  0.897238   0.607843 0.298077 0.400000 0.331906
+post_call       Random forest 0.541935 0.877479  0.893923   0.750000 0.115385 0.200000 0.138889
+post_call      Prior baseline 0.114917 0.500000  0.885083   0.000000 0.000000 0.000000 0.000000
+ threshold       AP  ROC_AUC  accuracy  precision   recall       F1       F2  TN  FP  FN  TP
+       0.5 0.318016 0.688862  0.890608   0.600000 0.144231 0.232558 0.170068 791  10  89  15
+       0.1 0.318016 0.688862  0.649724   0.183976 0.596154 0.281179 0.411687 526 275  42  62
+     feature     mean       sd
+    age_band 0.013556 0.011944
+balance_band 0.018330 0.009932
+     housing 0.035764 0.017122
+    poutcome 0.169666 0.016177
+{'selected': {'pre_call': 'Logistic regression', 'post_call': 'Logistic regression'}, 'threshold': 0.1, 'train_rows': 3616, 'test_rows': 905, 'train_yes': 417, 'test_yes': 104}

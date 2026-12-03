@@ -1,0 +1,9 @@
+stage,model,CV_AP,CV_SD,params
+pre_call,Logistic regression,0.3015234127763982,0.037698530615573315,"{""model__C"": 1, ""model__class_weight"": null}"
+pre_call,Decision tree,0.29367898156716066,0.04807334611229909,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 30}"
+pre_call,Random forest,0.2987833451315508,0.04310212536775903,"{""model__class_weight"": null, ""model__max_depth"": 5, ""model__min_samples_leaf"": 20}"
+pre_call,Prior baseline,0.115320796460177,0.0,{}
+post_call,Logistic regression,0.46854917783138383,0.05754589269727157,"{""model__C"": 10, ""model__class_weight"": null}"
+post_call,Decision tree,0.43261367254357747,0.054810395371544654,"{""model__class_weight"": null, ""model__max_depth"": null, ""model__min_samples_leaf"": 30}"
+post_call,Random forest,0.46484883351872613,0.045850487822309556,"{""model__class_weight"": null, ""model__max_depth"": 5, ""model__min_samples_leaf"": 5}"
+post_call,Prior baseline,0.115320796460177,0.0,{}

@@ -1,0 +1,11 @@
+{
+  "selected": {
+    "pre_call": "Logistic regression",
+    "post_call": "Logistic regression"
+  },
+  "threshold": 0.1,
+  "train_rows": 3616,
+  "test_rows": 905,
+  "train_yes": 417,
+  "test_yes": 104
+}
